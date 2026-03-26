@@ -1,0 +1,149 @@
+.ocean-layout {
+  width: min(1300px, 100%);
+  margin: 0 auto;
+  padding: calc(var(--nav-height) + 2rem) 2rem 4rem;
+}
+
+.ocean-hero-banner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  padding: 2rem;
+  border: 1px solid rgba(0, 180, 216, 0.25);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(0, 50, 100, 0.7), rgba(0, 20, 50, 0.95) 50%, rgba(4, 13, 26, 0.98));
+}
+
+.ocean-key {
+  text-align: center;
+}
+
+.ocean-key__label {
+  margin-bottom: 0.35rem;
+  color: var(--sky);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.ocean-key__value {
+  color: var(--foam);
+  font-size: 2.5rem;
+  font-weight: 900;
+}
+
+.ocean-key__sub {
+  color: var(--sky);
+  font-size: 0.82rem;
+}
+
+.ocean-key--center {
+  border-inline: 1px solid var(--glass-border);
+}
+
+.ocean-alert {
+  margin-bottom: 1.5rem;
+}
+
+.ocean-main-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.ocean-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.wave-viz {
+  position: relative;
+  overflow: hidden;
+  height: 110px;
+  margin: 1rem 0;
+  border: 1px solid rgba(0, 180, 216, 0.15);
+  border-radius: var(--radius-sm);
+  background: linear-gradient(180deg, transparent, rgba(0, 100, 180, 0.1));
+}
+
+.wave-viz__wave {
+  position: absolute;
+  left: -50%;
+  bottom: 0;
+  width: 200%;
+  height: 70px;
+  border-radius: 40% 60% 50% 50%;
+  background: rgba(0, 180, 216, 0.35);
+}
+
+.wave-viz__wave:nth-child(2) {
+  bottom: -8px;
+  background: rgba(21, 96, 189, 0.38);
+}
+
+.wave-viz__label {
+  position: absolute;
+  top: 10px;
+  left: 14px;
+  color: var(--sky);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.wave-viz__ht {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  color: var(--foam);
+  font-family: var(--font-mono);
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.buoy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.buoy-card {
+  padding: 1rem;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-sm);
+  background: rgba(14, 52, 96, 0.36);
+}
+
+.buoy-card__id {
+  margin-bottom: 0.35rem;
+  color: var(--teal);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+.buoy-card__temp {
+  color: var(--foam);
+  font-family: var(--font-mono);
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.buoy-card__wave {
+  color: var(--sky);
+  font-size: 0.78rem;
+}
+
+@media (max-width: 900px) {
+  .ocean-hero-banner,
+  .ocean-main-grid,
+  .buoy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ocean-key--center {
+    border-inline: 0;
+    border-block: 1px solid var(--glass-border);
+    padding-block: 1rem;
+  }
+}

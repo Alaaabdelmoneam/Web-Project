@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Storm Tracker — OceanWatch</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="storms.css" />
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</a>
+  <div class="navbar__links">
+    <a href="weather.html">Weather</a>
+    <a href="ocean.html">Ocean</a>
+    <a href="forecast.html">Forecast</a>
+    <a href="tides.html">Tides</a>
+    <a href="storms.html" class="active">Storms</a>
+    <a href="climate.html">Climate</a>
+    <a href="marine.html">Marine</a>
+    <a href="map.html">Map</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+
+  <main class="storms-layout">
+    <div class="page-head">
+      <div>
+        <div class="section__tag">Storms</div>
+        <h1 class="page-title">Storm Tracker</h1>
+        <p class="page-meta">One active storm, one short outlook, and a compact basin summary.</p>
+      </div>
+      <div class="flex gap-sm">
+        <span class="badge badge-red">1 Active Storm</span>
+        <span class="badge badge-blue">2 Disturbances</span>
+      </div>
+    </div>
+
+    <div class="alert-banner storm-alert">
+      <span class="storm-alert__icon">🌀</span>
+      <div>
+        <strong>Advisory 24: Hurricane Delia</strong>
+        <p>NNW motion continues with tropical-storm watches along the southeast coast.</p>
+      </div>
+    </div>
+
+    <section class="active-storm-card">
+      <div class="storm-top">
+        <div>
+          <div class="storm-category-row">
+            <span class="storm-category-badge cat2">Category 2</span>
+            <span class="storm-category-badge ts">Hurricane</span>
+          </div>
+          <h2>Hurricane Delia</h2>
+          <p>Strong winds and surge remain the primary coastal threats over the next two days.</p>
+        </div>
+        <div class="storm-position">
+          <div class="storm-position__label">Position</div>
+          <div class="storm-position__value">18.4°N · 72.6°W</div>
+          <div class="storm-position__meta">105 mph · 966 mbar</div>
+        </div>
+      </div>
+
+      <div class="storm-vitals">
+        <div class="storm-vital">
+          <div class="storm-vital__label">Surge</div>
+          <div class="storm-vital__value">2.5m</div>
+        </div>
+        <div class="storm-vital">
+          <div class="storm-vital__label">Wind</div>
+          <div class="storm-vital__value">105mph</div>
+        </div>
+        <div class="storm-vital">
+          <div class="storm-vital__label">Landfall</div>
+          <div class="storm-vital__value">Mar 26</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="storms-grid">
+      <section class="glass-card">
+        <div class="lbl mb-2">48-Hour Outlook</div>
+        <div class="data-row"><span class="data-row__label">Now</span><span class="data-row__value text-gold">Cat 2</span></div>
+        <div class="data-row"><span class="data-row__label">+24h</span><span class="data-row__value text-coral">Strong Cat 2</span></div>
+        <div class="data-row"><span class="data-row__label">+48h</span><span class="data-row__value text-coral">Possible Cat 3</span></div>
+      </section>
+
+      <section class="glass-card">
+        <div class="lbl mb-2">Other Systems</div>
+        <div class="system-item">
+          <strong>Disturbance 93L</strong>
+          <p>Low development odds west of Cape Verde.</p>
+        </div>
+        <div class="system-item">
+          <strong>Western Gulf Trough</strong>
+          <p>Heavy rain threat without tropical organization.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <div class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</div>
+      <p>Live coastal updates from Station Alpha.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="weather.html">Weather</a></li>
+        <li><a href="ocean.html">Ocean</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 OceanWatch</div>
+</footer>
+
+</body>
+</html>

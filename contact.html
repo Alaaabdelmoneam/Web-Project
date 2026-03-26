@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — OceanWatch</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</a>
+  <div class="navbar__links">
+    <a href="weather.html">Weather</a>
+    <a href="ocean.html">Ocean</a>
+    <a href="forecast.html">Forecast</a>
+    <a href="tides.html">Tides</a>
+    <a href="storms.html">Storms</a>
+    <a href="climate.html">Climate</a>
+    <a href="marine.html">Marine</a>
+    <a href="map.html">Map</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+</nav>
+
+
+
+  <main class="contact-layout">
+
+    <!-- Header -->
+    <div class="contact-header">
+      <div class="contact-header__tag">Station Alpha · 18.3°N 66.1°W</div>
+      <h1 class="contact-header__title">Get in <span>Touch</span></h1>
+      <p class="contact-header__sub">Contact the team about data access, research, press, or general station questions.</p>
+    </div>
+
+    <!-- Two-column layout -->
+    <div class="contact-cols">
+
+      <!-- Contact form -->
+      <div class="form-panel">
+        <div class="form-panel__title">📬 Send a Message</div>
+
+        <form action="#" method="post" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" name="first_name" placeholder="Ada" autocomplete="given-name" />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="last_name" placeholder="Lovelace" autocomplete="family-name" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="ada@university.edu" autocomplete="email" />
+          </div>
+
+          <div class="form-group">
+            <label for="org">Organization (optional)</label>
+            <input type="text" id="org" name="org" placeholder="Research Institute / Company" autocomplete="organization" />
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="" disabled selected>Select a subject</option>
+              <option value="data">Data Access &amp; API</option>
+              <option value="research">Research Partnership</option>
+              <option value="media">Media &amp; Press</option>
+              <option value="alert">Alert &amp; Forecast</option>
+              <option value="education">Education &amp; Outreach</option>
+              <option value="vessel">Research Vessel Charter</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="priority">Priority</label>
+            <select id="priority" name="priority">
+              <option value="normal" selected>Normal — reply within 2 business days</option>
+              <option value="high">High — actively monitoring situation</option>
+              <option value="urgent">Urgent — safety or emergency</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="msg">Message</label>
+            <textarea id="msg" name="message" placeholder="Describe your inquiry in detail…"></textarea>
+          </div>
+
+          <button type="submit" class="form-submit">Send Message →</button>
+          <div class="form-note">We do not share your information with third parties. For urgent marine emergencies, call the Emergency Hotline directly.</div>
+        </form>
+      </div>
+
+      <!-- Info sidebar -->
+      <div class="contact-info-stack">
+
+        <!-- Emergency -->
+        <div class="info-card">
+          <div class="info-card__title">Emergency Hotline</div>
+          <div class="emergency-banner">
+            <div class="emergency-banner__icon">🚨</div>
+            <div>
+              <div class="emergency-banner__label">24/7 Maritime Emergency</div>
+              <div class="emergency-banner__number">+1 (800) 555-0199</div>
+            </div>
+          </div>
+          <p class="emergency-note">For life-threatening events at sea, tropical storm imminent warnings, rip current rescues, or HAB (Harmful Algal Bloom) contamination reports. Staffed around the clock.</p>
+        </div>
+
+        <!-- Address -->
+        <div class="info-card">
+          <div class="info-card__title">Station Address</div>
+          <div class="address-line">
+            <div class="address-icon">🏢</div>
+            <div>
+              <div class="address-detail__label">HQ Office</div>
+              <div class="address-detail__value">OceanWatch Station Alpha<br>Coastal Science Complex, Bldg. 4<br>San Juan, Puerto Rico 00901</div>
+            </div>
+          </div>
+          <div class="address-line">
+            <div class="address-icon">📍</div>
+            <div>
+              <div class="address-detail__label">Buoy Station</div>
+              <div class="address-detail__value">18.345°N · 66.089°W<br>Caribbean Sea — 14 nautical miles offshore</div>
+            </div>
+          </div>
+          <div class="address-line address-line--last">
+            <div class="address-icon">🕐</div>
+            <div>
+              <div class="address-detail__label">Office Hours</div>
+              <div class="address-detail__value">Monday – Friday, 08:00 – 17:00 AST<br>Station operates 24/7/365</div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Social / data links -->
+        <div class="info-card">
+          <div class="info-card__title">Data &amp; Social Links</div>
+          <div class="social-row">
+            <a href="#" class="social-link">🌐 API Portal</a>
+            <a href="#" class="social-link">📦 Data Bulk Download</a>
+            <a href="#" class="social-link">🐦 Twitter</a>
+            <a href="#" class="social-link">🌀 NDBC Feed</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+  </main>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <div class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</div>
+      <p>Live coastal updates from Station Alpha.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="weather.html">Weather</a></li>
+        <li><a href="ocean.html">Ocean</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 OceanWatch</div>
+</footer>
+
+</body>
+</html>

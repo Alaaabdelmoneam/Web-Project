@@ -1,0 +1,156 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ocean Conditions — OceanWatch</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="ocean.css" />
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</a>
+  <div class="navbar__links">
+    <a href="weather.html">Weather</a>
+    <a href="ocean.html" class="active">Ocean</a>
+    <a href="forecast.html">Forecast</a>
+    <a href="tides.html">Tides</a>
+    <a href="storms.html">Storms</a>
+    <a href="climate.html">Climate</a>
+    <a href="marine.html">Marine</a>
+    <a href="map.html">Map</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+
+  <main class="ocean-layout">
+    <div class="page-head">
+      <div>
+        <div class="section__tag">Ocean</div>
+        <h1 class="page-title">Ocean Conditions</h1>
+        <p class="page-meta">North Atlantic ocean update from the last 5 minutes.</p>
+      </div>
+      <div class="flex gap-sm">
+        <span class="badge badge-blue">247 Buoys Active</span>
+        <span class="badge badge-amber">Small Craft Advisory</span>
+      </div>
+    </div>
+
+    <section class="ocean-hero-banner">
+      <div class="ocean-key">
+        <div class="ocean-key__label">Wave Height</div>
+        <div class="ocean-key__value text-aqua">1.4 m</div>
+        <div class="ocean-key__sub">Peak period 8.2 s</div>
+      </div>
+      <div class="ocean-key ocean-key--center">
+        <div class="ocean-key__label">Sea Temp</div>
+        <div class="ocean-key__value">19.8 °C</div>
+        <div class="ocean-key__sub">0.4°C above average</div>
+      </div>
+      <div class="ocean-key">
+        <div class="ocean-key__label">Salinity</div>
+        <div class="ocean-key__value text-teal">35.6 ‰</div>
+        <div class="ocean-key__sub">Within seasonal range</div>
+      </div>
+    </section>
+
+    <div class="alert-bar alert-bar--warning ocean-alert">
+      <span class="alert-bar__icon">🌊</span>
+      <span class="alert-bar__text"><strong>High Surf Notice</strong> for west-facing beaches near evening high tide.</span>
+      <span class="badge badge-amber">Active</span>
+    </div>
+
+    <div class="ocean-main-grid">
+      <section class="glass-card">
+        <div class="lbl mb-2">Wave Summary</div>
+        <div class="wave-viz">
+          <div class="wave-viz__wave"></div>
+          <div class="wave-viz__wave"></div>
+          <div class="wave-viz__label">Live Wave Height</div>
+          <div class="wave-viz__ht">1.4m</div>
+        </div>
+        <div class="data-row">
+          <span class="data-row__label">Max Wave Height</span>
+          <span class="data-row__value">2.1m</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row__label">Mean Direction</span>
+          <span class="data-row__value">NNE</span>
+        </div>
+        <div class="data-row">
+          <span class="data-row__label">Wave Period</span>
+          <span class="data-row__value">6.4s</span>
+        </div>
+      </section>
+
+      <div class="ocean-right">
+        <section class="glass-card">
+          <div class="lbl mb-2">Water Chemistry</div>
+          <div class="data-row">
+            <span class="data-row__label">Dissolved Oxygen</span>
+            <span class="data-row__value">7.8 mg/L</span>
+          </div>
+          <div class="data-row">
+            <span class="data-row__label">pH</span>
+            <span class="data-row__value">8.12</span>
+          </div>
+          <div class="data-row">
+            <span class="data-row__label">Chlorophyll-a</span>
+            <span class="data-row__value">1.4 μg/L</span>
+          </div>
+          <div class="data-row">
+            <span class="data-row__label">Turbidity</span>
+            <span class="data-row__value">1.2 NTU</span>
+          </div>
+        </section>
+
+        <section class="glass-card">
+          <div class="flex-between mb-2">
+            <div class="lbl">Buoy Readings</div>
+            <a href="map.html" class="badge badge-blue">Map</a>
+          </div>
+          <div class="buoy-grid">
+            <article class="buoy-card">
+              <div class="buoy-card__id">Buoy 01</div>
+              <div class="buoy-card__temp">19.4°C</div>
+              <div class="buoy-card__wave">Wave 1.2m · 7.8s</div>
+            </article>
+            <article class="buoy-card">
+              <div class="buoy-card__id">Buoy 03</div>
+              <div class="buoy-card__temp">19.8°C</div>
+              <div class="buoy-card__wave">Wave 1.5m · 8.4s</div>
+            </article>
+            <article class="buoy-card">
+              <div class="buoy-card__id">Buoy 12</div>
+              <div class="buoy-card__temp text-sky">Delayed</div>
+              <div class="buoy-card__wave">Last report 20 min ago</div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <div class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</div>
+      <p>Live coastal updates from Station Alpha.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="weather.html">Weather</a></li>
+        <li><a href="ocean.html">Ocean</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 OceanWatch</div>
+</footer>
+
+</body>
+</html>

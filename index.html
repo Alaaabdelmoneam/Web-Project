@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OceanWatch — Ocean & Weather Station</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</a>
+  <div class="navbar__links">
+    <a href="weather.html">Weather</a>
+    <a href="ocean.html">Ocean</a>
+    <a href="forecast.html">Forecast</a>
+    <a href="tides.html">Tides</a>
+    <a href="storms.html">Storms</a>
+    <a href="climate.html">Climate</a>
+    <a href="marine.html">Marine</a>
+    <a href="map.html">Map</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+
+  <section class="home-hero">
+    <div class="stars" aria-hidden="true">
+      <div class="star star--1"></div>
+      <div class="star star--2"></div>
+      <div class="star star--3"></div>
+    </div>
+    <div class="hero-orb" aria-hidden="true"></div>
+    <div class="bubbles" aria-hidden="true">
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+    </div>
+
+    <div class="hero__content">
+      <span class="hero__eyebrow">Real-Time Coastal Monitoring</span>
+      <h1 class="hero__title">Ocean and Weather in One Place</h1>
+      <p class="hero__subtitle">
+        Live weather, ocean conditions, tides, storms, maps, and climate in one
+        simple public dashboard.
+      </p>
+      <div class="hero__cta">
+        <a href="weather.html" class="btn btn-primary">Current Weather</a>
+        <a href="ocean.html" class="btn btn-secondary">Ocean Conditions</a>
+      </div>
+    </div>
+
+    <div class="conditions-bar">
+      <div class="cond-item">
+        <span class="cond-item__icon">🌡️</span>
+        <div class="cond-item__value">22°C</div>
+        <div class="cond-item__label">Air</div>
+      </div>
+      <div class="cond-item">
+        <span class="cond-item__icon">💨</span>
+        <div class="cond-item__value">18 kt</div>
+        <div class="cond-item__label">Wind</div>
+      </div>
+      <div class="cond-item">
+        <span class="cond-item__icon">🌊</span>
+        <div class="cond-item__value">1.4 m</div>
+        <div class="cond-item__label">Wave</div>
+      </div>
+      <div class="cond-item">
+        <span class="cond-item__icon">🌒</span>
+        <div class="cond-item__value">2.7 m</div>
+        <div class="cond-item__label">Range</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="container">
+      <div class="section__header">
+        <div class="section__tag">Pages</div>
+        <h2 class="section__title">Core Pages</h2>
+        <p class="section__desc">The full site is still here, with simpler layouts and shorter summaries.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="feature-grid">
+        <a href="weather.html" class="feature-card">
+          <div class="feature-card__icon icon-bg-blue">⛅</div>
+          <div class="feature-card__title">Weather</div>
+          <div class="feature-card__desc">Temperature, wind, humidity, and visibility.</div>
+        </a>
+        <a href="ocean.html" class="feature-card">
+          <div class="feature-card__icon icon-bg-teal">🌊</div>
+          <div class="feature-card__title">Ocean</div>
+          <div class="feature-card__desc">Wave height, sea temperature, and chemistry.</div>
+        </a>
+        <a href="forecast.html" class="feature-card">
+          <div class="feature-card__icon icon-bg-sky">📅</div>
+          <div class="feature-card__title">Forecast</div>
+          <div class="feature-card__desc">Short-range weather and marine outlook.</div>
+        </a>
+        <a href="tides.html" class="feature-card">
+          <div class="feature-card__icon icon-bg-mint">🌒</div>
+          <div class="feature-card__title">Tides</div>
+          <div class="feature-card__desc">Next tide events and a compact schedule.</div>
+        </a>
+        <a href="storms.html" class="feature-card">
+          <div class="feature-card__icon icon-bg-amber">⚡</div>
+          <div class="feature-card__title">Storms</div>
+          <div class="feature-card__desc">Active systems and current advisories.</div>
+        </a>
+        <a href="map.html" class="feature-card">
+          <div class="feature-card__icon icon-bg-coral">🗺️</div>
+          <div class="feature-card__title">Map</div>
+          <div class="feature-card__desc">Main stations, buoys, and warning areas.</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="alerts-section">
+    <div class="container alerts-stack">
+      <div class="alert-bar alert-bar--warning">
+        <span class="alert-bar__icon">⚠️</span>
+        <span class="alert-bar__text"><strong>Small Craft Advisory</strong> for exposed coastal waters this afternoon.</span>
+        <a href="storms.html" class="badge badge-amber">Details</a>
+      </div>
+      <div class="alert-bar alert-bar--info">
+        <span class="alert-bar__icon">🌊</span>
+        <span class="alert-bar__text"><strong>High Surf Notice</strong> for west-facing beaches near evening high tide.</span>
+        <a href="tides.html" class="badge badge-blue">Tides</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2>Need the full station overview?</h2>
+    <p>Jump to the map, climate, marine life, about, or contact pages from the navigation above.</p>
+    <a href="map.html" class="btn btn-primary">Open Station Map</a>
+  </section>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <div class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</div>
+      <p>Live coastal updates from Station Alpha.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="weather.html">Weather</a></li>
+        <li><a href="ocean.html">Ocean</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 OceanWatch</div>
+</footer>
+
+</body>
+</html>

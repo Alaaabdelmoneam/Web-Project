@@ -1,0 +1,71 @@
+.forecast-layout {
+  width: min(1300px, 100%);
+  margin: 0 auto;
+  padding: calc(var(--nav-height) + 2rem) 2rem 4rem;
+}
+
+.day-cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.day-card {
+  padding: 0.95rem 0.75rem;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  background: var(--glass-bg);
+  text-align: center;
+}
+
+.day-card.active {
+  border-color: var(--teal);
+  background: linear-gradient(145deg, rgba(0, 180, 216, 0.2), rgba(0, 100, 180, 0.15));
+}
+
+.day-card__day { color: var(--sky); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; }
+.day-card__icon { display: block; margin: 0.4rem 0; font-size: 1.6rem; }
+.day-card__temp { color: var(--foam); font: 800 1.1rem var(--font-mono); }
+.day-card__note { color: var(--sky); font-size: 0.76rem; }
+
+.detail-panel {
+  margin-bottom: 1.5rem;
+  padding: 1.6rem;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(145deg, rgba(13, 33, 55, 0.9), rgba(4, 13, 26, 0.95));
+}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.detail-header h2 { color: var(--foam); font-size: 1.5rem; font-weight: 800; }
+.detail-header p { color: var(--sky); font-size: 0.88rem; }
+.detail-icon-big { font-size: 2.6rem; }
+.detail-temp-big { margin-left: auto; color: var(--foam); font: 900 2.6rem var(--font-mono); }
+
+.detail-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.detail-metric {
+  padding: 1rem;
+  border: 1px solid rgba(72, 202, 228, 0.12);
+  border-radius: var(--radius-sm);
+  background: rgba(72, 202, 228, 0.06);
+}
+
+.detail-metric__label { color: var(--sky); font-size: 0.72rem; text-transform: uppercase; }
+.detail-metric__value { color: var(--foam); font: 800 1.15rem var(--font-mono); }
+.detail-metric__sub { color: var(--sky); font-size: 0.78rem; }
+
+@media (max-width: 900px) {
+  .day-cards,
+  .detail-grid { grid-template-columns: 1fr 1fr; }
+  .detail-header { flex-wrap: wrap; }
+  .detail-temp-big { margin-left: 0; }
+}

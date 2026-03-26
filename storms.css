@@ -1,0 +1,80 @@
+.storms-layout {
+  width: min(1300px, 100%);
+  margin: 0 auto;
+  padding: calc(var(--nav-height) + 2rem) 2rem 4rem;
+}
+
+.storm-alert {
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(230, 57, 70, 0.35);
+  background: rgba(230, 57, 70, 0.12);
+}
+
+.storm-alert__icon { font-size: 1.3rem; }
+.storm-alert p { color: var(--sky); font-size: 0.84rem; }
+
+.active-storm-card {
+  margin-bottom: 1.5rem;
+  padding: 2rem;
+  border: 1px solid rgba(230, 57, 70, 0.35);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(80, 30, 30, 0.5), rgba(13, 33, 55, 0.9));
+}
+
+.storm-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.storm-top h2 { color: var(--foam); font-size: 2rem; font-weight: 900; }
+.storm-top p { max-width: 520px; color: var(--sky); }
+.storm-category-row { display: flex; gap: 0.6rem; margin-bottom: 0.6rem; }
+
+.storm-category-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.cat2 { color: #ffa012; background: rgba(255, 160, 20, 0.15); border: 1px solid rgba(255, 160, 20, 0.35); }
+.ts { color: var(--aqua); background: rgba(72, 202, 228, 0.12); border: 1px solid rgba(72, 202, 228, 0.3); }
+
+.storm-position { text-align: right; }
+.storm-position__label { color: var(--teal); font-size: 0.7rem; text-transform: uppercase; }
+.storm-position__value { color: var(--foam); font: 700 1rem var(--font-mono); }
+.storm-position__meta { color: var(--sky); font-size: 0.78rem; }
+
+.storm-vitals {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.storm-vital {
+  padding: 1rem;
+  border: 1px solid rgba(230, 57, 70, 0.15);
+  border-radius: var(--radius-sm);
+  background: rgba(4, 13, 26, 0.5);
+  text-align: center;
+}
+
+.storm-vital__label { color: var(--sky); font-size: 0.68rem; text-transform: uppercase; }
+.storm-vital__value { color: var(--coral); font: 800 1.25rem var(--font-mono); }
+
+.storms-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.system-item + .system-item { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(72, 202, 228, 0.08); }
+.system-item strong { color: var(--foam); }
+.system-item p { color: var(--sky); font-size: 0.84rem; }
+
+@media (max-width: 800px) {
+  .storms-grid,
+  .storm-vitals { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>7-Day Forecast — OceanWatch</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="forecast.css" />
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</a>
+  <div class="navbar__links">
+    <a href="weather.html">Weather</a>
+    <a href="ocean.html">Ocean</a>
+    <a href="forecast.html" class="active">Forecast</a>
+    <a href="tides.html">Tides</a>
+    <a href="storms.html">Storms</a>
+    <a href="climate.html">Climate</a>
+    <a href="marine.html">Marine</a>
+    <a href="map.html">Map</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+
+  <main class="forecast-layout">
+    <div class="page-head">
+      <div>
+        <div class="section__tag">Forecast</div>
+        <h1 class="page-title">7-Day Forecast</h1>
+        <p class="page-meta">A short day-by-day forecast with one marine outlook.</p>
+      </div>
+      <div class="flex gap-sm">
+        <span class="badge badge-blue">GFS Model</span>
+        <span class="badge badge-green">Updated 45 min ago</span>
+      </div>
+    </div>
+
+    <section class="day-cards">
+      <article class="day-card active"><div class="day-card__day">Mon</div><div class="day-card__icon">⛅</div><div class="day-card__temp">22° / 16°</div><div class="day-card__note">Wind 18 kt</div></article>
+      <article class="day-card"><div class="day-card__day">Tue</div><div class="day-card__icon">🌤️</div><div class="day-card__temp">25° / 17°</div><div class="day-card__note">Dry</div></article>
+      <article class="day-card"><div class="day-card__day">Wed</div><div class="day-card__icon">🌧️</div><div class="day-card__temp">19° / 13°</div><div class="day-card__note">Rain</div></article>
+      <article class="day-card"><div class="day-card__day">Thu</div><div class="day-card__icon">⛈️</div><div class="day-card__temp">17° / 12°</div><div class="day-card__note">Windy</div></article>
+      <article class="day-card"><div class="day-card__day">Fri</div><div class="day-card__icon">🌤️</div><div class="day-card__temp">21° / 14°</div><div class="day-card__note">Calmer</div></article>
+    </section>
+
+    <section class="detail-panel">
+      <div class="detail-header">
+        <div class="detail-icon-big">⛅</div>
+        <div>
+          <h2>Today at a Glance</h2>
+          <p>Partly cloudy through the afternoon with only a small chance of isolated showers.</p>
+        </div>
+        <div class="detail-temp-big">22°C</div>
+      </div>
+
+      <div class="detail-grid">
+        <div class="detail-metric"><div class="detail-metric__label">Wind</div><div class="detail-metric__value">18 kt</div><div class="detail-metric__sub">NNE gusts to 32 kt</div></div>
+        <div class="detail-metric"><div class="detail-metric__label">Rain</div><div class="detail-metric__value">5%</div><div class="detail-metric__sub">Under 0.5 mm</div></div>
+        <div class="detail-metric"><div class="detail-metric__label">Humidity</div><div class="detail-metric__value">68%</div><div class="detail-metric__sub">Dew point 15.2°C</div></div>
+      </div>
+    </section>
+
+    <section class="marine-outlook glass-card">
+      <div class="lbl mb-2">Marine Outlook</div>
+      <div class="data-row"><span class="data-row__label">Today</span><span class="data-row__value">Small craft caution</span></div>
+      <div class="data-row"><span class="data-row__label">Midweek</span><span class="data-row__value">Rougher seas</span></div>
+      <div class="data-row"><span class="data-row__label">Weekend</span><span class="data-row__value">Calmer and warmer</span></div>
+    </section>
+  </main>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <div class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</div>
+      <p>Live coastal updates from Station Alpha.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="weather.html">Weather</a></li>
+        <li><a href="ocean.html">Ocean</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 OceanWatch</div>
+</footer>
+
+</body>
+</html>

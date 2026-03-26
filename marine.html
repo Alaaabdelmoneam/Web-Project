@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marine Life — OceanWatch</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="marine.css" />
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</a>
+  <div class="navbar__links">
+    <a href="weather.html">Weather</a>
+    <a href="ocean.html">Ocean</a>
+    <a href="forecast.html">Forecast</a>
+    <a href="tides.html">Tides</a>
+    <a href="storms.html">Storms</a>
+    <a href="climate.html">Climate</a>
+    <a href="marine.html" class="active">Marine</a>
+    <a href="map.html">Map</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+
+  <main class="marine-layout">
+    <div class="page-head">
+      <div>
+        <div class="section__tag">Marine Life</div>
+        <h1 class="page-title">Marine Life</h1>
+        <p class="page-meta">A short ecosystem snapshot from recent buoy and survey reports.</p>
+      </div>
+      <div class="flex gap-sm">
+        <span class="badge badge-green">Ecosystem Moderate</span>
+        <span class="badge badge-blue">Spring Season</span>
+      </div>
+    </div>
+
+    <section class="marine-hero-stats">
+      <article class="marine-stat"><div class="marine-stat__icon">🐾</div><div class="marine-stat__value">247</div><div class="marine-stat__label">Species</div></article>
+      <article class="marine-stat"><div class="marine-stat__icon">📋</div><div class="marine-stat__value">1,842</div><div class="marine-stat__label">Sightings</div></article>
+      <article class="marine-stat"><div class="marine-stat__icon">⚠️</div><div class="marine-stat__value text-gold">18</div><div class="marine-stat__label">Protected</div></article>
+    </section>
+
+    <div class="marine-grid">
+      <section class="glass-card">
+        <div class="lbl mb-2">Ecosystem Health</div>
+        <div class="data-row"><span class="data-row__label">Phytoplankton</span><span class="data-row__value">82%</span></div>
+        <div class="data-row"><span class="data-row__label">Coral Cover</span><span class="data-row__value text-gold">65%</span></div>
+        <div class="data-row"><span class="data-row__label">Seagrass</span><span class="data-row__value text-coral">43%</span></div>
+      </section>
+
+      <section class="glass-card">
+        <div class="lbl mb-2">Species Watch</div>
+        <div class="watch-item"><strong>Humpback whales</strong><p>Migration activity remains above seasonal average.</p></div>
+        <div class="watch-item"><strong>Green turtles</strong><p>Nesting beaches show stable counts versus last year.</p></div>
+      </section>
+    </div>
+
+    <div class="alert-banner marine-alert">
+      <span class="marine-alert__icon">🪸</span>
+      <div>
+        <strong>Coral Bleaching Watch</strong>
+        <p>Warm anomalies continue in Sector 4 and reef stress remains under observation.</p>
+      </div>
+    </div>
+  </main>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <div class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</div>
+      <p>Live coastal updates from Station Alpha.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="weather.html">Weather</a></li>
+        <li><a href="ocean.html">Ocean</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 OceanWatch</div>
+</footer>
+
+</body>
+</html>

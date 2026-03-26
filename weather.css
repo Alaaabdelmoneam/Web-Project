@@ -1,0 +1,155 @@
+.weather-layout {
+  width: min(1300px, 100%);
+  margin: 0 auto;
+  padding: calc(var(--nav-height) + 2rem) 2rem 4rem;
+}
+
+.weather-alert {
+  margin-bottom: 1.5rem;
+}
+
+.weather-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.main-weather-card {
+  padding: 2.4rem;
+  border: 1px solid rgba(0, 180, 216, 0.3);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, rgba(0, 180, 216, 0.18), rgba(13, 33, 55, 0.95) 40%, rgba(4, 13, 26, 0.98));
+}
+
+.location-tag {
+  margin-bottom: 1.4rem;
+  color: var(--sky);
+  font-size: 0.82rem;
+}
+
+.temp-display {
+  color: var(--foam);
+  font-size: 6rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.temp-display sup {
+  color: var(--sky);
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.condition-display {
+  margin: 0.5rem 0 0.25rem;
+  color: var(--aqua);
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.feels-like {
+  color: var(--sky);
+  font-size: 0.9rem;
+}
+
+.temp-range {
+  display: flex;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--glass-border);
+}
+
+.temp-range-item span:first-child {
+  display: block;
+  color: var(--sky);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.temp-range-item span:last-child {
+  color: var(--foam);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.metric-card {
+  padding: 1.25rem;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  background: var(--glass-bg);
+}
+
+.metric-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+}
+
+.metric-card__name {
+  color: var(--sky);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.metric-card__icon {
+  font-size: 1.2rem;
+}
+
+.metric-card__value {
+  color: var(--foam);
+  font-family: var(--font-mono);
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.metric-card__unit {
+  color: var(--sky);
+  font-family: var(--font-main);
+  font-size: 1rem;
+}
+
+.metric-card__sub {
+  margin-top: 0.5rem;
+  color: var(--sky);
+  font-size: 0.8rem;
+}
+
+.humidity-fill {
+  width: 68%;
+}
+
+.daylight-card {
+  padding-top: 1.2rem;
+}
+
+@media (max-width: 1024px) {
+  .weather-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .weather-layout {
+    padding-inline: 1rem;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}

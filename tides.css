@@ -1,0 +1,193 @@
+﻿    .tides-layout {
+      padding: calc(var(--nav-height) + 2rem) 2rem 4rem;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+    .tide-overview {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .tide-event-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transition: all var(--transition);
+    }
+
+    .tide-event-card:hover { border-color: rgba(72,202,228,0.4); transform: translateY(-3px); }
+    .tide-event-card.high { border-top: 3px solid var(--aqua); }
+    .tide-event-card.low { border-top: 3px solid var(--ocean-blue); }
+
+    .tide-event-card__type {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .tide-event-card__type.high-label { color: var(--aqua); }
+    .tide-event-card__type.low-label { color: var(--teal); }
+
+    .tide-event-card__time {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--foam);
+      font-family: var(--font-mono);
+      letter-spacing: -0.03em;
+    }
+
+    .tide-event-card__height {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-top: 0.3rem;
+    }
+
+    .tide-event-card.high .tide-event-card__height { color: var(--aqua); }
+    .tide-event-card.low .tide-event-card__height { color: var(--teal); }
+
+    .tide-event-card__remaining {
+      font-size: 0.75rem;
+      color: var(--sky);
+      margin-top: 0.4rem;
+    }
+
+    .tide-chart-container {
+      background: linear-gradient(145deg, rgba(13,33,55,0.9), rgba(4,13,26,0.95));
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tide-hours {
+      display: flex;
+      justify-content: space-between;
+      padding: 0 0.5rem;
+    }
+    .tide-hours span { font-size: 0.65rem; color: var(--sky); }
+
+    .tide-visual {
+      position: relative;
+      height: 180px;
+      background: rgba(0,180,216,0.03);
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(0,180,216,0.1);
+      overflow: hidden;
+      margin: 1.5rem 0 2.5rem;
+    }
+
+    .tide-visual::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent calc(25% - 1px),
+        rgba(72,202,228,0.07) calc(25% - 1px),
+        rgba(72,202,228,0.07) 25%
+      );
+    }
+
+    .tide-path {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .tide-bars {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .tide-col {
+      flex: 1;
+      height: var(--h, 40%);
+      background: linear-gradient(0deg,
+        rgba(21,96,189,0.5) 0%,
+        rgba(0,180,216,0.35) 70%,
+        rgba(72,202,228,0.1) 100%);
+      border-right: 1px solid rgba(72,202,228,0.04);
+      transition: height 0.5s ease;
+    }
+
+    .tide-now-line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--gold);
+      left: 54%;
+      box-shadow: 0 0 8px var(--gold);
+    }
+
+    .tide-now-label {
+      position: absolute;
+      top: 6px;
+      left: 55%;
+      font-size: 0.65rem;
+      color: var(--gold);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .tide-axis-y {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 4px 0;
+    }
+
+    .tide-axis-y span {
+      font-size: 0.6rem;
+      color: rgba(144,224,239,0.5);
+      text-align: right;
+      padding-right: 6px;
+    }
+    .moon-phase { display: flex; align-items: center; gap: 1.5rem; }
+
+    .moon-icon {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 65% 40%, var(--gold), var(--amber), #8B6914);
+      box-shadow: 0 0 20px rgba(255,214,10,0.2);
+      flex-shrink: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .moon-icon::after {
+      content: '';
+      position: absolute;
+      top: -5px;
+      left: -20px;
+      width: 70px;
+      height: 80px;
+      background: var(--deep-navy);
+      border-radius: 50%;
+    }
+
+    @media (max-width: 900px) {
+      .tide-overview { grid-template-columns: repeat(2, 1fr); }
+      .tide-calendar { grid-template-columns: repeat(7, 1fr); }
+    }
+    @media (max-width: 600px) { .tide-overview { grid-template-columns: 1fr 1fr; } }

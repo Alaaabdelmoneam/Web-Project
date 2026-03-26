@@ -1,0 +1,155 @@
+.map-layout {
+  width: min(1300px, 100%);
+  margin: 0 auto;
+  padding: calc(var(--nav-height) + 2rem) 2rem 4rem;
+}
+
+.ocean-map {
+  position: relative;
+  overflow: hidden;
+  height: 520px;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(72, 202, 228, 0.15);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, #020a14, #04183a 30%, #061e4a 55%, #061530 80%, #040d1a);
+}
+
+.land {
+  position: absolute;
+  background: linear-gradient(135deg, rgba(30, 55, 30, 0.85), rgba(20, 40, 20, 0.9));
+}
+
+.land-north { top: 0; left: 0; right: 0; height: 18%; border-radius: 0 0 40% 60% / 0 0 80% 60%; }
+.land-east { top: 12%; right: 0; width: 22%; height: 36%; border-radius: 60% 0 0 50%; }
+.land-south { bottom: 0; left: 30%; right: 0; height: 14%; border-radius: 40% 60% 0 0; }
+
+.coverage-ring {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 1px dashed rgba(0, 180, 216, 0.18);
+  border-radius: 50%;
+}
+
+.ring-a {
+  width: 170px;
+  height: 170px;
+  top: 38%;
+  left: 34%;
+}
+
+.ring-b {
+  width: 140px;
+  height: 140px;
+  top: 56%;
+  left: 60%;
+}
+
+.station-marker,
+.storm-indicator {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.station-alpha { top: 38%; left: 34%; }
+.station-n2 { top: 24%; left: 55%; }
+.station-east { top: 55%; left: 60%; }
+.station-south { top: 66%; left: 42%; }
+.storm-delia { top: 46%; left: 18%; }
+
+.station-pulse {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+.station-dot,
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.station-marker.main .station-dot,
+.legend-dot--main { background: var(--aqua); box-shadow: 0 0 8px var(--aqua); }
+.station-marker.buoy .station-dot,
+.legend-dot--buoy { background: var(--teal); box-shadow: 0 0 8px var(--teal); }
+.station-marker.warn .station-dot,
+.legend-dot--warn { background: var(--gold); box-shadow: 0 0 8px var(--gold); }
+
+.station-label,
+.storm-label {
+  margin-top: 0.35rem;
+  color: var(--foam);
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.storm-icon {
+  font-size: 2rem;
+}
+
+.map-legend {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(72, 202, 228, 0.2);
+  border-radius: var(--radius-sm);
+  background: rgba(4, 13, 26, 0.84);
+}
+
+.legend-title {
+  margin-bottom: 0.55rem;
+  color: var(--foam);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--sky);
+  font-size: 0.72rem;
+}
+
+.legend-item + .legend-item {
+  margin-top: 0.35rem;
+}
+
+.station-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.station-card {
+  padding: 1rem;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  background: var(--glass-bg);
+}
+
+.station-card--warn {
+  border-color: rgba(255, 214, 10, 0.35);
+}
+
+.station-card__name {
+  color: var(--foam);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.station-card__meta {
+  color: var(--sky);
+  font-size: 0.82rem;
+}
+
+@media (max-width: 900px) {
+  .station-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

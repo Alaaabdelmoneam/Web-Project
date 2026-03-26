@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Current Weather — OceanWatch</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="weather.css" />
+</head>
+<body>
+<nav class="navbar">
+  <a href="index.html" class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</a>
+  <div class="navbar__links">
+    <a href="weather.html" class="active">Weather</a>
+    <a href="ocean.html">Ocean</a>
+    <a href="forecast.html">Forecast</a>
+    <a href="tides.html">Tides</a>
+    <a href="storms.html">Storms</a>
+    <a href="climate.html">Climate</a>
+    <a href="marine.html">Marine</a>
+    <a href="map.html">Map</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+
+  <main class="weather-layout">
+    <div class="page-head">
+      <div>
+        <div class="section__tag">Weather</div>
+        <h1 class="page-title">Current Weather</h1>
+        <p class="page-meta">Station Alpha weather update from the last 2 minutes.</p>
+      </div>
+      <div class="flex gap-sm">
+        <span class="badge badge-green">All Sensors Online</span>
+        <span class="badge badge-blue">March 23, 2026</span>
+      </div>
+    </div>
+
+    <div class="alert-bar alert-bar--warning weather-alert">
+      <span class="alert-bar__icon">⚠️</span>
+      <span class="alert-bar__text"><strong>Small Craft Advisory</strong> through 18:00 UTC with gusts up to 32 knots.</span>
+      <a href="storms.html" class="badge badge-amber">Storms</a>
+    </div>
+
+    <div class="weather-grid">
+      <section class="main-weather-card">
+        <div class="location-tag">📍 North Atlantic · Station Alpha</div>
+        <div class="temp-display">22<sup>°C</sup></div>
+        <div class="condition-display">Partly Cloudy</div>
+        <div class="feels-like">Feels like 24°C with a light marine breeze.</div>
+        <div class="temp-range">
+          <div class="temp-range-item">
+            <span>High</span>
+            <span>26°C</span>
+          </div>
+          <div class="temp-range-item">
+            <span>Low</span>
+            <span>16°C</span>
+          </div>
+          <div class="temp-range-item">
+            <span>Monthly Avg</span>
+            <span>20°C</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="right-panel">
+        <div class="metrics-grid">
+          <article class="metric-card">
+            <div class="metric-card__header">
+              <span class="metric-card__name">Wind</span>
+              <span class="metric-card__icon">💨</span>
+            </div>
+            <div class="metric-card__value">18 <span class="metric-card__unit">kt</span></div>
+            <div class="metric-card__sub">NNE with gusts to 32 kt</div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-card__header">
+              <span class="metric-card__name">Humidity</span>
+              <span class="metric-card__icon">💧</span>
+            </div>
+            <div class="metric-card__value">68 <span class="metric-card__unit">%</span></div>
+            <div class="progress-bar">
+              <div class="progress-bar__fill humidity-fill"></div>
+            </div>
+            <div class="metric-card__sub">Dew point: 15.2°C</div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-card__header">
+              <span class="metric-card__name">Pressure</span>
+              <span class="metric-card__icon">🧭</span>
+            </div>
+            <div class="metric-card__value">1012 <span class="metric-card__unit">hPa</span></div>
+            <div class="metric-card__sub">Steady trend over the last 3 hours</div>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-card__header">
+              <span class="metric-card__name">Visibility</span>
+              <span class="metric-card__icon">🔭</span>
+            </div>
+            <div class="metric-card__value">14 <span class="metric-card__unit">km</span></div>
+            <div class="metric-card__sub">Clear horizon offshore</div>
+          </article>
+        </div>
+
+        <section class="glass-card daylight-card">
+          <div class="lbl mb-2">Daylight</div>
+          <div class="data-row">
+            <span class="data-row__label">Sunrise</span>
+            <span class="data-row__value">06:12</span>
+          </div>
+          <div class="data-row">
+            <span class="data-row__label">Solar Noon</span>
+            <span class="data-row__value">12:30</span>
+          </div>
+          <div class="data-row">
+            <span class="data-row__label">Sunset</span>
+            <span class="data-row__value">18:47</span>
+          </div>
+          <div class="data-row">
+            <span class="data-row__label">UV Index</span>
+            <span class="data-row__value text-gold">5 Moderate</span>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <div class="navbar__logo"><div class="logo-icon">🌊</div>OceanWatch</div>
+      <p>Live coastal updates from Station Alpha.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="weather.html">Weather</a></li>
+        <li><a href="ocean.html">Ocean</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 OceanWatch</div>
+</footer>
+
+</body>
+</html>
